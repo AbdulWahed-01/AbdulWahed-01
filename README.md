@@ -23,7 +23,7 @@
 ```typescript
 const abdulwahed_01: Developer = {
   name:      "abdulwahed-01",
-  role:      "Frontend or full-stack engineer",
+  role:      "AI Engineer",
   location:  "Building from the open web",
   currently: "building in public",
   stack:     ["Python", "JavaScript", "HTML", "CSS", "Batchfile"],
